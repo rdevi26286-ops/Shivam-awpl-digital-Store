@@ -1,0 +1,8 @@
+{
+  "name": "Remix Shivam AWPL Digital Store",
+  "description": "Shop authentic Ayurvedic wellness, immunity, personal care, and herbal lifestyle products at Shivam AWPL Digital Store with instant WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
